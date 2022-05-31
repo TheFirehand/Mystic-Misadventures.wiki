@@ -1,0 +1,1 @@
+Ares, the Greek God of War, was a god that was soon usurped by Mars, the Roman God of War. His greatest achievement was the [Smoldering Gauntlet](https://github.com/TheFirehand/Mystic-Misadventures/wiki/Smoldering-Gauntlet-(Mainstream-Reality)).
