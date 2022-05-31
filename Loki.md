@@ -1,0 +1,1 @@
+Loki, the God of Mischief, was a Norse god that advised an unknown author to write the [Books of Loki’s Mischief](https://github.com/TheFirehand/Mystic-Misadventures/wiki/Books-of-Loki%E2%80%99s-Mischief).
