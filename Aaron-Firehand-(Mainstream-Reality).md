@@ -1,3 +1,3 @@
-Aaron Firehand is a super hero that originally worked for the Agency of Super Heroes. When he interacted with the Smoldering Gauntlet, a relic that bestowed the rage of Ares, he began to try and free his people: the powered individuals. Being a Level 1 Super Power, he was hard to beat.
+Aaron Firehand is a super hero that originally worked for the [Agency of Super Heroes](https://github.com/TheFirehand/Mystic-Misadventures/wiki/Agency-of-Super-Heroes-(Mainstream-Reality)). When he interacted with the Smoldering Gauntlet, a relic that bestowed the rage of Ares, he began to try and free his people: the powered individuals. Being a Level 1 Super Power, he was hard to beat.
 
 Soon after, Aaron began to search for the Books of Loki’s Mischief, which would summon the God of Mischief himself. It is unknown why he wanted the book. He has reached out to James Bronzeheart for an unknown reason.
