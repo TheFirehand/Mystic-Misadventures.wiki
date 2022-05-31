@@ -1,1 +1,1 @@
-The Book of Loki’s Mischief were written to tip the balances of good and evil. Because they were not written by Loki, the author is unknown.
+The Book of Loki’s Mischief were written to tip the balances of good and evil. Because they were not written by [Loki](https://github.com/TheFirehand/Mystic-Misadventures/wiki/Loki), the author is unknown.
